@@ -143,8 +143,13 @@ export default function SnakeGame() {
   return (
     <div className="text-center mt-10 space-y-6 font-sans">
       <h2 className="text-3xl font-extrabold tracking-widest  drop-shadow-md ">
-        🎮 <span  className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-gray-500 via-gray-800 to-pink-500 
-             uppercase tracking-widest  drop-shadow-md ">Game Time!</span>
+        🎮{" "}
+        <span
+          className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-gray-500 via-gray-800 to-pink-500 
+             uppercase tracking-widest  drop-shadow-md "
+        >
+          Game Time!
+        </span>
       </h2>
       <h1 className="text-5xl font-black text-green-600 tracking-widest  drop-shadow-md animate-bounce">
         🐍 Snake <span className="text-red-600">&</span> 🍓 Fruits
@@ -200,7 +205,9 @@ export default function SnakeGame() {
         </div>
       </div>
       <div className="mb-4 flex justify-between items-center">
-        <h2 className="text-xl font-bold p-1 rounded bg-yellow-400">Score: {score}</h2>
+        <h2 className="text-xl font-bold p-1 rounded bg-yellow-400">
+          Score: {score}
+        </h2>
 
         {!gameOver && (
           <button
